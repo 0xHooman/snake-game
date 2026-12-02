@@ -1,29 +1,24 @@
-##### This is the snake game in python designed using the tkinter
+# Snake Game (Python)
 
-### Libraries used
-##### tkinter (to install this use pip install tkinter)
-##### pygame (to install this use pip install pygame)
-##### math
-##### random
+A classic Snake game in Python, built on Pygame, with a Tkinter dialog on game over. It was one of my first projects.
 
-### How to run the game
+![Gameplay](snake.jpg)
 
-##### Run the game.py file to start the game.
+## Run it
 
-### Points to keep in mind
+```bash
+pip install pygame
+python Game.py
+```
 
-##### If your snake is moving from left to right and you press left key, game will be over.
+Tkinter comes with most Python installs. On Linux, install `python3-tk` if it's missing.
 
-##### If your snake is moving from right to left and you press right key, game will be over.
+## Controls
 
-##### If your snake is moving from down to up and you press down key, game will be over.
+Use the arrow keys to steer. Eat the food to grow, and don't hit the walls or yourself.
 
-##### If your snake is moving from up to down and you press up key, game will be over.
+![Game over](snakeend.jpg)
 
-##### Points are calculated on the basis of food captures which will be displayed at the end of the game.
+## Built with
 
-<br><br>
-<img src = "./snake.jpg">
-
-<br><br>
-<img src = "./snakeend.jpg">
+Python · Pygame · Tkinter
